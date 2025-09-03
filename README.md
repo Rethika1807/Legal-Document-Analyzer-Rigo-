@@ -5,7 +5,7 @@ y
 AI-powered legal document analyzer using IBM Granite 3.0 2B Instruct with a Streamlit UI.
 
 
-
+ 
 ## Features
 - Clause simplification
 - Named Entity Recognition (NER)
