@@ -1,0 +1,11 @@
+transformers==4.43.3
+torch
+accelerate>=0.31.0
+sentencepiece
+safetensors
+streamlit>=1.35.0
+PyPDF2>=3.0.0
+python-docx>=1.1.2
+protobuf<5
+bitsandbytes>=0.41.0
+
